@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "421816498733",
+    "project_id": "zp-school-app-4acbf",
+    "storage_bucket": "zp-school-app-4acbf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:421816498733:android:18795ae5c3974db80516a4",
+        "android_client_info": {
+          "package_name": "com.example.zp_school"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAahrMN85iRH5FhReNiYLCnUie65bBMQOA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
